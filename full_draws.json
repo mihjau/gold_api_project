@@ -1,0 +1,287 @@
+[
+    {
+        "timestamp": 1798044850,
+        "datetime": "2026-12-23T16:54:10Z",
+        "metal": "XAU",
+        "currency": "USD",
+        "exchange": "FOREXCOM",
+        "symbol": "FOREXCOM:XAUUSD",
+        "open_time": 1797984000,
+        "open_price": 3599.255,
+        "prev_close_price": 3599.255,
+        "low_price": 3568.365,
+        "high_price": 3613.64,
+        "price": 3589.08,
+        "unit": "troy_ounce",
+        "change": -10.18,
+        "change_percent": -0.28,
+        "ask": 3589.29,
+        "bid": 3588.67,
+        "spread": {
+            "value": 0.62,
+            "percentage": 0.0173
+        },
+        "range": {
+            "value": 45.275,
+            "percentage": 1.2579
+        },
+        "price_per_unit": {
+            "troy_ounce": 3589.08,
+            "avoirdupois_ounce": 3271.2969,
+            "gram": 115.3916,
+            "kilogram": 115391.6015,
+            "grain": 7.4773,
+            "pennyweight": 179.454,
+            "tola": 1345.905,
+            "tael": 4361.7292,
+            "baht": 1759.0296
+        },
+        "melt_price_per_gram": {
+            "24k": 115.3916,
+            "23k": 110.5836,
+            "22k": 105.7756,
+            "21k": 100.9676,
+            "20k": 96.1597,
+            "18k": 86.5437,
+            "16k": 76.9277,
+            "14k": 67.3118,
+            "12k": 57.6958,
+            "10k": 48.0798,
+            "9k": 43.2719,
+            "8k": 38.4639
+        },
+        "currency_info": {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "US$"
+        }
+    },
+    {
+        "timestamp": 1798044852,
+        "datetime": "2026-12-23T16:54:12Z",
+        "metal": "XAU",
+        "currency": "USD",
+        "exchange": "FOREXCOM",
+        "symbol": "FOREXCOM:XAUUSD",
+        "open_time": 1797984000,
+        "open_price": 3599.255,
+        "prev_close_price": 3599.255,
+        "low_price": 3568.365,
+        "high_price": 3613.64,
+        "price": 3589.135,
+        "unit": "troy_ounce",
+        "change": -10.12,
+        "change_percent": -0.28,
+        "ask": 3589.37,
+        "bid": 3588.77,
+        "spread": {
+            "value": 0.6,
+            "percentage": 0.0167
+        },
+        "range": {
+            "value": 45.275,
+            "percentage": 1.2579
+        },
+        "price_per_unit": {
+            "troy_ounce": 3589.135,
+            "avoirdupois_ounce": 3271.347,
+            "gram": 115.3934,
+            "kilogram": 115393.3698,
+            "grain": 7.4774,
+            "pennyweight": 179.4567,
+            "tola": 1345.9256,
+            "tael": 4361.796,
+            "baht": 1759.0565
+        },
+        "melt_price_per_gram": {
+            "24k": 115.3934,
+            "23k": 110.5853,
+            "22k": 105.7773,
+            "21k": 100.9692,
+            "20k": 96.1612,
+            "18k": 86.5451,
+            "16k": 76.9289,
+            "14k": 67.3128,
+            "12k": 57.6967,
+            "10k": 48.0806,
+            "9k": 43.2725,
+            "8k": 38.4645
+        },
+        "currency_info": {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "US$"
+        }
+    },
+    {
+        "timestamp": 1798044852,
+        "datetime": "2026-12-23T16:54:12Z",
+        "metal": "XAU",
+        "currency": "USD",
+        "exchange": "FOREXCOM",
+        "symbol": "FOREXCOM:XAUUSD",
+        "open_time": 1797984000,
+        "open_price": 3599.255,
+        "prev_close_price": 3599.255,
+        "low_price": 3568.365,
+        "high_price": 3613.64,
+        "price": 3589.135,
+        "unit": "troy_ounce",
+        "change": -10.12,
+        "change_percent": -0.28,
+        "ask": 3589.37,
+        "bid": 3588.77,
+        "spread": {
+            "value": 0.6,
+            "percentage": 0.0167
+        },
+        "range": {
+            "value": 45.275,
+            "percentage": 1.2579
+        },
+        "price_per_unit": {
+            "troy_ounce": 3589.135,
+            "avoirdupois_ounce": 3271.347,
+            "gram": 115.3934,
+            "kilogram": 115393.3698,
+            "grain": 7.4774,
+            "pennyweight": 179.4567,
+            "tola": 1345.9256,
+            "tael": 4361.796,
+            "baht": 1759.0565
+        },
+        "melt_price_per_gram": {
+            "24k": 115.3934,
+            "23k": 110.5853,
+            "22k": 105.7773,
+            "21k": 100.9692,
+            "20k": 96.1612,
+            "18k": 86.5451,
+            "16k": 76.9289,
+            "14k": 67.3128,
+            "12k": 57.6967,
+            "10k": 48.0806,
+            "9k": 43.2725,
+            "8k": 38.4645
+        },
+        "currency_info": {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "US$"
+        }
+    },
+    {
+        "timestamp": 1798044853,
+        "datetime": "2026-12-23T16:54:13Z",
+        "metal": "XAU",
+        "currency": "USD",
+        "exchange": "FOREXCOM",
+        "symbol": "FOREXCOM:XAUUSD",
+        "open_time": 1797984000,
+        "open_price": 3599.255,
+        "prev_close_price": 3599.255,
+        "low_price": 3568.365,
+        "high_price": 3613.64,
+        "price": 3589.125,
+        "unit": "troy_ounce",
+        "change": -10.13,
+        "change_percent": -0.28,
+        "ask": 3589.38,
+        "bid": 3588.87,
+        "spread": {
+            "value": 0.51,
+            "percentage": 0.0142
+        },
+        "range": {
+            "value": 45.275,
+            "percentage": 1.2579
+        },
+        "price_per_unit": {
+            "troy_ounce": 3589.125,
+            "avoirdupois_ounce": 3271.3379,
+            "gram": 115.393,
+            "kilogram": 115393.0483,
+            "grain": 7.4773,
+            "pennyweight": 179.4562,
+            "tola": 1345.9219,
+            "tael": 4361.7839,
+            "baht": 1759.0516
+        },
+        "melt_price_per_gram": {
+            "24k": 115.393,
+            "23k": 110.585,
+            "22k": 105.7769,
+            "21k": 100.9689,
+            "20k": 96.1608,
+            "18k": 86.5447,
+            "16k": 76.9287,
+            "14k": 67.3126,
+            "12k": 57.6965,
+            "10k": 48.0804,
+            "9k": 43.2724,
+            "8k": 38.4643
+        },
+        "currency_info": {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "US$"
+        }
+    },
+    {
+        "timestamp": 1798044854,
+        "datetime": "2026-12-23T16:54:14Z",
+        "metal": "XAU",
+        "currency": "USD",
+        "exchange": "FOREXCOM",
+        "symbol": "FOREXCOM:XAUUSD",
+        "open_time": 1797984000,
+        "open_price": 3599.255,
+        "prev_close_price": 3599.255,
+        "low_price": 3568.365,
+        "high_price": 3613.64,
+        "price": 3589.07,
+        "unit": "troy_ounce",
+        "change": -10.18,
+        "change_percent": -0.28,
+        "ask": 3589.38,
+        "bid": 3588.87,
+        "spread": {
+            "value": 0.51,
+            "percentage": 0.0142
+        },
+        "range": {
+            "value": 45.275,
+            "percentage": 1.2579
+        },
+        "price_per_unit": {
+            "troy_ounce": 3589.07,
+            "avoirdupois_ounce": 3271.2878,
+            "gram": 115.3913,
+            "kilogram": 115391.28,
+            "grain": 7.4772,
+            "pennyweight": 179.4535,
+            "tola": 1345.9013,
+            "tael": 4361.717,
+            "baht": 1759.0247
+        },
+        "melt_price_per_gram": {
+            "24k": 115.3913,
+            "23k": 110.5833,
+            "22k": 105.7754,
+            "21k": 100.9674,
+            "20k": 96.1594,
+            "18k": 86.5435,
+            "16k": 76.9275,
+            "14k": 67.3116,
+            "12k": 57.6957,
+            "10k": 48.0797,
+            "9k": 43.2717,
+            "8k": 38.4638
+        },
+        "currency_info": {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "US$"
+        }
+    }
+]
